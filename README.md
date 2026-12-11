@@ -1,9 +1,9 @@
-<h1 align="center">Hi 👋, I'm Vedanth Rao T</h1>
-<h3 align="center">Computer Science Student | Open Source Enthusiast </h3>
+# Hi, I'm Vedanth Rao T 👋
 
-- 🎓 Computer Science student from India  
-- 🌱 Currently learning **AI / Machine Learning** and strengthening **DSA & Backend development**
-- 🔭 Exploring **real-world projects and open-source contributions**
-- 👯 Looking to collaborate on **open-source projects**
-- 🎯 Goal: build a strong open-source profile and contribute meaningfully
-- 📫 Reach me at **tvedanthrao@gmail.com**
+I'm a third-year computer science student at VVCE, Mysuru. I build full-stack apps and experiment with LLM tools and workflows.
+
+## Open-source contributions
+
+- **Lamatic AgentKit:** Built a scheduled News Digest workflow in Lamatic Studio that deduplicates tech and AI stories before ranking them. The exported template was merged upstream in [PR #337](https://github.com/Lamatic/AgentKit/pull/337).
+
+[LinkedIn](https://www.linkedin.com/in/vedanth-rao-t) · [Email](mailto:tvedanthrao@gmail.com)
